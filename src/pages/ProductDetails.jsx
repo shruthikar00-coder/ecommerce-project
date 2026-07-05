@@ -1,7 +1,7 @@
 import React, { useContext } from "react";
 import { useParams } from "react-router-dom";
 import { Container, Typography, Button, Box } from "@mui/material";
-import { products } from "../data/products";
+import { products } from "../data/Products";
 import { CartContext } from "../context/CartContext";
 function ProductDetails() {
   const { id } = useParams();
